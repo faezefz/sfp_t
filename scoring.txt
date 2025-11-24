@@ -1,0 +1,13 @@
+Error with SVC: The 'scoring' parameter of RandomizedSearchCV must be a str among {
+    'fowlkes_mallows_score', 'roc_auc_ovo_weighted', 'recall', 'neg_mean_squared_error', 'neg_brier_score', 
+    'roc_auc_ovr_weighted', 'precision_micro', 'jaccard_samples', 'precision_weighted', 'neg_mean_squared_log_error', 
+    'jaccard', 'roc_auc_ovr', 'd2_absolute_error_score', 'f1_samples', 'mutual_info_score', 
+    'neg_mean_absolute_percentage_error', 'neg_mean_absolute_error', 'matthews_corrcoef',
+     'neg_root_mean_squared_log_error', 'neg_log_loss', 'neg_max_error', 'neg_mean_poisson_deviance', 
+     'homogeneity_score', 'f1_macro', 'normalized_mutual_info_score', 'neg_negative_likelihood_ratio', 'f1', 
+     'adjusted_mutual_info_score', 'neg_median_absolute_error', 'recall_samples', 'recall_weighted', 'precision_macro', 
+     'completeness_score', 'v_measure_score', 'jaccard_macro', 'precision', 'top_k_accuracy', 'accuracy', 'f1_micro', 
+     'roc_auc_ovo', 'r2', 'recall_macro', 'rand_score', 'average_precision', 'neg_root_mean_squared_error', 'roc_auc',
+      'adjusted_rand_score', 'balanced_accuracy', 'jaccard_weighted', 'neg_mean_gamma_deviance', 'explained_variance', 
+      'jaccard_micro', 'precision_samples', 'positive_likelihood_ratio', 'recall_micro', 'f1_weighted'},
+       a callable, an instance of 'list', an instance of 'tuple', an instance of 'dict' or None. Got 'roc_curve_auc' instead.. Using default model.
